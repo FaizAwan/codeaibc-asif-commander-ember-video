@@ -1,2 +1,5 @@
-# codeaibc-asif-commander-ember-video
-COMMANDER EMBER Burger Video by Asif
+# COMMANDER EMBER Burger Video
+
+Built by **Asif** with CodeAIBC Studio.
+
+Live website: https://codeaibc.commandercity.org/asif/commander-ember-video/
